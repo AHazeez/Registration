@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hero - Beginner Auth Example</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>Create account</h1>
+      <form id="registerForm">
+        <input id="name" placeholder="Full name" required />
+        <input id="email" type="email" placeholder="you@example.com" required />
+        <input id="password" type="password" placeholder="Password (min 6 chars)" required />
+        <button type="submit">Register</button>
+        <div id="regMsg" class="note"></div>
+      </form>
+
+      <hr/>
+
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input id="loginEmail" type="email" placeholder="you@example.com" required />
+        <input id="loginPassword" type="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+        <div id="loginMsg" class="note"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

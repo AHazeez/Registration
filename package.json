@@ -1,0 +1,14 @@
+{
+  "name": "hero-beginner",
+  "version": "1.0.0",
+  "description": "Beginner full-stack example: Node + Express + MySQL (XAMPP) with simple register/login",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.18.2",
+    "mysql2": "^3.3.0"
+  }
+}
